@@ -1,3 +1,8 @@
+## 2.6.0+flappy.1
+
+- Fix iOS showCreator()/create() dropping event dates: set a gregorian calendar
+  on date components.
+
 ## 2.6.0
 
 - Fix Android's contacts provider crashing (and photos being lost) when many
